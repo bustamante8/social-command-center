@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Sign in · Social Media Command Center</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/app.css">
+<link rel="stylesheet" href="/assets/css/auth.css">
+<script src="/assets/js/config.js"></script>
+<script src="/assets/vendor/supabase.js"></script>
+<script src="/assets/js/sb.js"></script>
+</head>
+<body class="auth">
+<main class="auth-wrap">
+  <div class="auth-card">
+    <div class="auth-brand"><span id="bn">SOCIAL STUDIO</span><small id="bt">MARKETING COMMAND CENTER</small></div>
+
+    <form id="signin" novalidate>
+      <h1>Welcome back</h1>
+      <p class="mute">Sign in to your command center.</p>
+      <label>Email<input id="email" type="email" autocomplete="username" required></label>
+      <label>Password<input id="password" type="password" autocomplete="current-password" required></label>
+      <label class="chk"><input id="remember" type="checkbox" checked> Keep me signed in on this device</label>
+      <p id="err" class="err" role="alert" hidden></p>
+      <button class="btn pri wide" id="go" type="submit">Sign in</button>
+      <p class="center"><button type="button" class="linkbtn" id="toForgot">Forgot your password?</button></p>
+    </form>
+
+    <form id="forgot" novalidate hidden>
+      <h1>Reset password</h1>
+      <p class="mute">Enter your email and we'll send you a link to choose a new password.</p>
+      <label>Email<input id="femail" type="email" autocomplete="username" required></label>
+      <p id="fmsg" role="status" hidden></p>
+      <button class="btn pri wide" id="fgo" type="submit">Send reset link</button>
+      <p class="center"><button type="button" class="linkbtn" id="toSignin">Back to sign in</button></p>
+    </form>
+  </div>
+  <p class="auth-foot mute">Private workspace. Access is by invitation only.</p>
+</main>
+<script src="/assets/js/login.js"></script>
+</body>
+</html>

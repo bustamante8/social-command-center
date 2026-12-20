@@ -1,0 +1,18 @@
+/* Sign-in, reset and set-password pages */
+body.auth{min-height:100vh}
+.auth-wrap{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 16px;max-width:none}
+.auth-card{width:420px;max-width:100%;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px 32px;box-shadow:var(--sh)}
+.auth-brand{color:var(--bur);font:500 22px 'Playfair Display',Georgia,serif;letter-spacing:.16em;margin-bottom:26px;text-align:center}
+.auth-brand small{display:block;color:var(--mute);font:500 10px 'DM Sans',sans-serif;letter-spacing:.22em;margin-top:7px}
+.auth-card h1{font-size:28px;margin-bottom:4px}
+.auth-card p.mute{margin:0 0 20px}
+.auth-card label{display:block;font-size:13px;color:var(--mute);margin-bottom:14px}
+.auth-card label input{margin-top:5px}
+.auth-card .chk{font-size:14px}
+.wide{width:100%;padding:12px 16px;margin-top:6px}
+.center{text-align:center;margin:16px 0 0}
+.auth-foot{font-size:12px;margin-top:18px}
+#fmsg,#msg{background:var(--sage);border-radius:12px;padding:10px 12px;font-size:14px}
+.err{background:#b2453f14;border-radius:12px;padding:10px 12px;font-size:14px}
+button[disabled]{opacity:.6;cursor:wait}
+@media(max-width:480px){.auth-card{padding:26px 20px;border-radius:20px}}
