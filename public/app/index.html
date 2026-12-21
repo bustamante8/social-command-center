@@ -7,7 +7,7 @@
 <title>Social Media Command Center</title>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/app.css">
 <script src="/assets/js/config.js"></script>
 <script src="/assets/vendor/supabase.js"></script>
@@ -15,10 +15,11 @@
 </head>
 <body>
 <div class="boot" id="boot"><div class="spin" aria-hidden="true"></div><p>Loading your workspace…</p></div>
-<div class="app" hidden><nav id="nav"></nav><main><div id="view"></div></main></div>
+<div class="app" id="app" hidden><aside id="nav"></aside><div class="mainc"><header id="top"></header><main><div id="view"></div></main></div></div>
 <div id="modal" hidden></div>
 <script src="/assets/js/data.js"></script>
 <script src="/assets/js/app.js"></script>
+<script src="/assets/js/studio.js"></script>
 <script src="/assets/js/admin.js"></script>
 <script src="/assets/js/main.js"></script>
 </body>

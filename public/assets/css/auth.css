@@ -1,9 +1,9 @@
 /* Sign-in, reset and set-password pages */
 body.auth{min-height:100vh}
 .auth-wrap{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 16px;max-width:none}
-.auth-card{width:420px;max-width:100%;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px 32px;box-shadow:var(--sh)}
-.auth-brand{color:var(--bur);font:500 22px 'Playfair Display',Georgia,serif;letter-spacing:.16em;margin-bottom:26px;text-align:center}
-.auth-brand small{display:block;color:var(--mute);font:500 10px 'DM Sans',sans-serif;letter-spacing:.22em;margin-top:7px}
+.auth-card{width:420px;max-width:100%;background:var(--card);border-radius:28px;padding:34px 32px;box-shadow:var(--sh)}
+.auth-brand{color:var(--bur);font:800 20px Inter,system-ui,sans-serif;letter-spacing:.14em;margin-bottom:26px;text-align:center}
+.auth-brand small{display:block;color:var(--mute);font:600 10px Inter,system-ui,sans-serif;letter-spacing:.22em;margin-top:7px}
 .auth-card h1{font-size:28px;margin-bottom:4px}
 .auth-card p.mute{margin:0 0 20px}
 .auth-card label{display:block;font-size:13px;color:var(--mute);margin-bottom:14px}
@@ -16,3 +16,5 @@ body.auth{min-height:100vh}
 .err{background:#b2453f14;border-radius:12px;padding:10px 12px;font-size:14px}
 button[disabled]{opacity:.6;cursor:wait}
 @media(max-width:480px){.auth-card{padding:26px 20px;border-radius:20px}}
+.auth-card label.chk{display:flex;align-items:center;gap:10px}
+.auth-card label.chk input{width:auto;margin:0}
